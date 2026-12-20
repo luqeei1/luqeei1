@@ -18,7 +18,7 @@ Software Engineer
 
 ### **Qualcomm** – Software Engineering Intern  
 *Apr 2026 – Sep 2026* 
-- Interning on the Voice and Music tools (Pylib) team
+- Intern on the Voice and Music tools (Pylib) team
 
 ### **OncoFlow** – Software Engineering & AI Intern  
 *Jul 2025 – Sep 2025*  
