@@ -3,17 +3,24 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:7c3aed&height=120&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=32&duration=2500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=850&height=60&lines=Akarsh+Bharadwaj+Gopalam" alt="Akarsh Bharadwaj Gopalam"/>
+<p align="center">
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=32&duration=2500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=850&height=60&lines=Akarsh+Bharadwaj+Gopalam" alt="Akarsh Bharadwaj Gopalam"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=650&height=50&lines=%E2%94%80%E2%94%80+%E2%97%88+SOFTWARE+ENGINEER+%E2%97%88+%E2%94%80%E2%94%80" alt="Software Engineer"/>
+<p align="center">
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=850&height=40&lines=%E2%94%80%E2%94%80+%E2%97%88+SOFTWARE+ENGINEER+%E2%97%88+%E2%94%80%E2%94%80" alt="Software Engineer"/>
+</p>
 
-<a href="https://www.linkedin.com/in/akarsh-gopalam-0778b722a">
-  <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=A78BFA"/>
-</a>
-<a href="mailto:abgopalam@gmail.com">
-  <img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=A78BFA"/>
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/akarsh-gopalam-0778b722a">
+    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=A78BFA"/>
+  </a>
+  <a href="mailto:abgopalam@gmail.com">
+    <img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=A78BFA"/>
+  </a>
+</p>
 
+</div>
 <br/><br/>
 
 </div>
