@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=32&duration=2500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=850&height=60&lines=Akarsh+Bharadwaj+Gopalam" alt="Akarsh Bharadwaj Gopalam"/>
 
-<p>Software Engineer</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2500&pause=5000&color=A78BFA&center=true&vCenter=true&width=600&height=40&lines=%3E+Software+Engineer_" alt="Software Engineer"/>
 
 <a href="https://www.linkedin.com/in/akarsh-gopalam-0778b722a">
   <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=A78BFA"/>
