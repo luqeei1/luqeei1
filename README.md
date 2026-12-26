@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=1&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%E2%97%8F%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%95%B1++S+O+F+T+W+A+R+E++E+N+G+I+N+E+E+R++%E2%95%B1%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%97%8F" alt="Software Engineer"/>
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Racing+Sans+One&size=34&duration=1&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=850&height=55&lines=SOFTWARE+ENGINEER" alt="Software Engineer"/>
 </p>
 
 <p align="center">
