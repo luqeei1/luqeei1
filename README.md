@@ -1,11 +1,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090b,50:312e81,100:7c3aed&text=Akarsh%20Bharadwaj%20Gopalam&fontSize=36&fontColor=ffffff&stroke=8b5cf6&strokeWidth=0.5&animation=fadeIn&fontAlignY=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,30:1e1b4b,70:4c1d95,100:7c3aed&height=140&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=2500&color=A78BFA&center=true&vCenter=true&width=600&height=45&lines=Software+Engineer" alt="Software Engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=800&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=30&lines=INITIALIZING...;LOADING+PROFILE...;SYSTEM+ONLINE" alt="Initialization"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3500&pause=5000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=850&height=65&lines=Akarsh+Bharadwaj+Gopalam" alt="Akarsh Bharadwaj Gopalam"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=19&duration=2500&pause=4000&color=A78BFA&center=true&vCenter=true&repeat=false&width=600&height=35&lines=Software+Engineer" alt="Software Engineer"/>
+
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/akarsh-gopalam-0778b722a">
   <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/>
@@ -16,9 +24,21 @@
 
 <br/><br/>
 
+<sub>
+<a href="#01--education">EDUCATION</a>
+&nbsp; / &nbsp;
+<a href="#02--professional-experience">EXPERIENCE</a>
+&nbsp; / &nbsp;
+<a href="#03--technical-skills">TECHNOLOGIES</a>
+&nbsp; / &nbsp;
+<a href="#04--contact-me">CONTACT</a>
+</sub>
+
+<br/><br/>
+
 </div>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
 
 ## `01` — Education
 
@@ -55,7 +75,7 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 
 <br/>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
 
 ## `02` — Professional Experience
 
@@ -65,7 +85,7 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 
 <img src="https://img.shields.io/badge/QUALCOMM-161b22?style=for-the-badge&logo=qualcomm&logoColor=A78BFA"/>
 
-`Apr – Sep 2026`
+`Apr 2026 – Sep 2026`
 
 </td>
 <td width="77%" valign="top">
@@ -82,7 +102,7 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 
 <img src="https://img.shields.io/badge/ONCOFLOW-161b22?style=for-the-badge&logoColor=A78BFA"/>
 
-`Jul – Sep 2025`
+`Jul 2025 – Sep 2025`
 
 </td>
 <td valign="top">
@@ -119,7 +139,7 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 
 <br/>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
 
 ## `03` — Technical Skills
 
@@ -158,7 +178,7 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 
 <br/><br/><br/>
 
-<sub><b>T O O L S &nbsp; & &nbsp; T E C H N O L O G I E S</b></sub>
+<sub><b>T O O L S &nbsp; &amp; &nbsp; T E C H N O L O G I E S</b></sub>
 
 <br/><br/>
 
@@ -174,7 +194,7 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 
 </div>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
 
 ## `04` — Contact Me
 
@@ -190,10 +210,10 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
   <img src="https://img.shields.io/badge/Akarsh_Gopalam-161b22?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/>
 </a>
 
-<br/><br/>
+<br/><br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=4000&color=6E7681&center=true&vCenter=true&width=500&height=30&lines=EOF+%E2%80%94+Thanks+for+stopping+by." alt="End of file"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2000&pause=3000&color=6E7681&center=true&vCenter=true&width=500&height=30&lines=%3E+Connection+established.;%3E+End+of+transmission.;%3E+_" alt="Terminal animation"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:7c3aed&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,30:1e1b4b,70:4c1d95,100:7c3aed&height=120&section=footer"/>
