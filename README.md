@@ -1,17 +1,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,30:1e1b4b,70:4c1d95,100:7c3aed&height=140&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:7c3aed&height=100&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=800&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=30&lines=INITIALIZING...;LOADING+PROFILE...;SYSTEM+ONLINE" alt="Initialization"/>
+</div>
 
-<br/>
+```bash
+akarsh@github:~$ cat profile.txt
+```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3500&pause=5000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=850&height=65&lines=Akarsh+Bharadwaj+Gopalam" alt="Akarsh Bharadwaj Gopalam"/>
+<div align="left">
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=C4B5FD&center=false&vCenter=true&repeat=false&width=850&height=50&lines=Akarsh+Bharadwaj+Gopalam" alt="Akarsh Bharadwaj Gopalam"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=19&duration=2500&pause=4000&color=A78BFA&center=true&vCenter=true&repeat=false&width=600&height=35&lines=Software+Engineer" alt="Software Engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=18&duration=2000&pause=1000&color=A78BFA&center=false&vCenter=true&repeat=false&width=600&height=35&lines=Software+Engineer" alt="Software Engineer"/>
 
 <br/><br/>
 
@@ -22,134 +24,80 @@
   <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=A78BFA"/>
 </a>
 
-<br/><br/>
-
-<sub>
-<a href="#01--education">EDUCATION</a>
-&nbsp; / &nbsp;
-<a href="#02--professional-experience">EXPERIENCE</a>
-&nbsp; / &nbsp;
-<a href="#03--technical-skills">TECHNOLOGIES</a>
-&nbsp; / &nbsp;
-<a href="#04--contact-me">CONTACT</a>
-</sub>
-
-<br/><br/>
-
 </div>
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
-
-## `01` — Education
-
-<table>
-<tr>
-<td width="75%" valign="top">
-
-### Imperial College London
-
-MEng Electronic and Information Engineering
-
-</td>
-<td align="right" valign="middle">
-
-`Sep 2023 – Jun 2027`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Orleans Park School Sixth Form
-
-A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
-
-</td>
-<td align="right" valign="middle">
-
-`Sep 2021 – Aug 2023`
-
-</td>
-</tr>
-</table>
 
 <br/>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
 
-## `02` — Professional Experience
+```bash
+akarsh@github:~$ cat education.txt
+```
 
-<table>
-<tr>
-<td width="23%" valign="top">
+## Education
+
+**Imperial College London** – MEng Electronic and Information Engineering  
+`Sep 2023 – Jun 2027`
+
+**Orleans Park School Sixth Form**  
+`Sep 2021 – Aug 2023`
+
+- A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
+
+<br/>
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
+
+```bash
+akarsh@github:~$ cat experience.txt
+```
+
+## Professional Experience
+
+### Qualcomm – Software Engineering Intern
 
 <img src="https://img.shields.io/badge/QUALCOMM-161b22?style=for-the-badge&logo=qualcomm&logoColor=A78BFA"/>
 
 `Apr 2026 – Sep 2026`
 
-</td>
-<td width="77%" valign="top">
-
-### Qualcomm – Software Engineering Intern
-
 - Intern on the Voice and Music tools (Pylib) team
 
-</td>
-</tr>
+<br/>
 
-<tr>
-<td valign="top">
+### OncoFlow – Software Engineering & AI Intern
 
 <img src="https://img.shields.io/badge/ONCOFLOW-161b22?style=for-the-badge&logoColor=A78BFA"/>
 
 `Jul 2025 – Sep 2025`
-
-</td>
-<td valign="top">
-
-### OncoFlow – Software Engineering & AI Intern
 
 - Built OncoFlow’s healthcare app using React (TypeScript) and TailwindCSS
 - Engineered an Express.js (TypeScript) notification service, reducing email latency by **42%**
 - Implemented Redis caching in Docker, reducing repeated chat suggestion queries to selected LLM by **50%+**
 - Optimized AI prompts with Python FastAPI on AWS EC2 for accurate PDF extraction and medical-grade guidance
 
-</td>
-</tr>
+<br/>
 
-<tr>
-<td valign="top">
+### BP Digital Science Sector – Insight
 
 <img src="https://img.shields.io/badge/BP-161b22?style=for-the-badge&logo=bp&logoColor=A78BFA"/>
 
 `Jun 2024`
 
-</td>
-<td valign="top">
-
-### BP Digital Science Sector – Insight
-
 - Designed a WeBots C++ project using an e-puck robot with 8 sensors, ensuring no collisions
 - Presented the project to the principal of Digital Science and received positive feedback
 - Explored embodied AI and deep learning in team meetings
 
-</td>
-</tr>
-</table>
-
 <br/>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
 
-## `03` — Technical Skills
+```bash
+akarsh@github:~$ ls -R ./skills/
+```
 
-<div align="center">
+## Technical Skills
 
-<br/>
-
-<sub><b>L A N G U A G E S</b></sub>
-
-<br/><br/>
+### `./languages/`
 
 <img src="https://skillicons.dev/icons?i=cpp&theme=dark" title="C++" alt="C++" width="48"/>
 <img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" alt="Python" width="48"/>
@@ -160,11 +108,9 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" title="SQL" alt="SQL" width="48"/>
 <img src="https://img.shields.io/badge/SV-18181b?style=for-the-badge" title="SystemVerilog" alt="SystemVerilog" width="48"/>
 
-<br/><br/><br/>
+<br/>
 
-<sub><b>F R A M E W O R K S &nbsp; / &nbsp; L I B R A R I E S</b></sub>
-
-<br/><br/>
+### `./frameworks_and_libraries/`
 
 <img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React" width="48"/>
 <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js" width="48"/>
@@ -176,11 +122,9 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" title="NumPy" alt="NumPy" width="48"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" title="Pandas" alt="Pandas" width="48"/>
 
-<br/><br/><br/>
+<br/>
 
-<sub><b>T O O L S &nbsp; &amp; &nbsp; T E C H N O L O G I E S</b></sub>
-
-<br/><br/>
+### `./tools_and_technologies/`
 
 <img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git" width="48"/>
 <img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux" width="48"/>
@@ -190,17 +134,15 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
 <img src="https://skillicons.dev/icons?i=aws&theme=dark" title="AWS EC2" alt="AWS EC2" width="48"/>
 <img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman" width="48"/>
 
-<br/><br/><br/>
+<br/><br/>
 
-</div>
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2"/>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=3"/>
+```bash
+akarsh@github:~$ cat contact.txt
+```
 
-## `04` — Contact Me
-
-<div align="center">
-
-<br/>
+## Contact Me
 
 <a href="mailto:abgopalam@gmail.com">
   <img src="https://img.shields.io/badge/abgopalam@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=A78BFA"/>
@@ -210,10 +152,19 @@ A-levels: Mathematics (A*), Further Mathematics (A*), Physics (A*)
   <img src="https://img.shields.io/badge/Akarsh_Gopalam-161b22?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/>
 </a>
 
-<br/><br/><br/>
+<br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2000&pause=3000&color=6E7681&center=true&vCenter=true&width=500&height=30&lines=%3E+Connection+established.;%3E+End+of+transmission.;%3E+_" alt="Terminal animation"/>
+```bash
+akarsh@github:~$ exit
+logout
+
+[Process completed with exit code 0]
+```
+
+<div align="left">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2000&pause=3000&color=A78BFA&center=false&vCenter=true&width=600&height=30&lines=Connection+closed.;_" alt="Connection closed"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,30:1e1b4b,70:4c1d95,100:7c3aed&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:7c3aed&height=100&section=footer"/>
