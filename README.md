@@ -130,27 +130,11 @@
 
 ---
 
-## 📊 GitHub Contributions
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ddd6fe&area=true&area_color=4c1d95&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="GitHub Contribution Graph"/>
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&ring_color=8b5cf6&include_all_commits=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=8" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&stroke=312E81&ring=8B5CF6&fire=A78BFA&currStreakNum=DDD6FE&sideNums=DDD6FE&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E" alt="GitHub Contribution Streak"/>
-
-<br/><br/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/384.gif" width="180" alt="Rayquaza"/>
 
 </div>
-
----
 
 ## 📫 Contact Me
 
